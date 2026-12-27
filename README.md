@@ -62,3 +62,4 @@ Add two or three of your own web search shortcuts on day one: your issue tracker
 Ueli Launcher Pro is a Windows desktop launcher; Windows 10 and Windows 11 are trademarks of Microsoft Corporation. This page is an independent write-up and is not affiliated with or endorsed by Microsoft or the Ueli project.
 
 <!-- m:33ef5cfba7 -->
+
